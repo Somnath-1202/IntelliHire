@@ -1,4 +1,4 @@
-# Interview Coach — AI-Powered Interview Preparation
+# IntelliHire — AI-Powered Interview Preparation
 
 Interview Coach is a full-stack preparation platform for students and early-career
 candidates. This repair preserves the existing dashboard, onboarding, mock interviews,
